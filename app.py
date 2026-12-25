@@ -3,7 +3,7 @@ import pandas as pd
 import plotly.express as px
 
 st.set_page_config(
-    page_title="AquaGuard AI",
+    page_title="Aqua Save 2.0",
     page_icon="💧",
     layout="wide"
 )
@@ -41,4 +41,4 @@ with col2:
     st.write("Water temperature, pH, turbidity and conductivity.")
 
 st.markdown("---")
-st.caption("AquaGuard AI | Research Project 2027")
+st.caption("Aqua Save 2.0 ")
